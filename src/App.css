@@ -1,0 +1,263 @@
+/* =========================================================
+   GLOBAL RESET & BASE STYLES
+   ========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  background: linear-gradient(135deg, #dcd6f7, #fbeaff);
+}
+
+
+/* =========================================================
+   APP CONTAINER
+   ========================================================= */
+
+.App {
+  width: 1200px;
+  margin: 60px auto;
+  padding: 30px;
+
+  border-radius: 14px;
+  background: linear-gradient(180deg, #ffffff, #f6f7ff);
+  box-shadow: 0 16px 45px rgba(108, 92, 231, 0.22);
+}
+
+
+/* =========================================================
+   HEADINGS
+   ========================================================= */
+
+.main h1 {
+  margin-bottom: 20px;
+  text-align: center;
+
+  color: #6c5ce7;
+}
+
+
+/* =========================================================
+   INPUT & FORM SECTION
+   ========================================================= */
+
+.inner {
+  display: flex;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.main input,
+.main select {
+  flex: 1;
+  padding: 12px;
+
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+
+  background-color: #f1f3f8;
+  transition: 0.3s;
+}
+
+.main input:focus,
+.main select:focus {
+  background-color: #ffffff;
+  border-color: #6c5ce7;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.main button {
+  padding: 12px 22px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(135deg, #6c5ce7, #5a4bdc);
+  color: #ffffff;
+
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.main button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(108, 92, 231, 0.35);
+}
+
+
+/* =========================================================
+   FILTER SECTION
+   ========================================================= */
+
+.filter {
+  margin-bottom: 20px;
+}
+
+.filter button,
+.filter select {
+  margin-right: 10px;
+  padding: 8px 16px;
+
+  border-radius: 20px;
+  border: 1px solid #6c5ce7;
+
+  background: #f1f3f8;
+  color: #6c5ce7;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.filter button:hover,
+.filter select:hover {
+  background-color: #6c5ce7;
+  color: #ffffff;
+}
+
+
+/* =========================================================
+   TABLE STYLES
+   ========================================================= */
+
+.table-wraped {
+  margin-top: 25px;
+  overflow: hidden;
+
+  border-radius: 14px;
+}
+
+.list-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.list-container th {
+  padding: 14px;
+
+  background-color: #6c5ce7;
+  color: #ffffff;
+
+  font-size: 14px;
+  text-align: center;
+}
+
+.list-container td {
+  padding: 14px;
+
+  background-color: #eef1fb;
+  font-size: 15px;
+  text-align: center;
+}
+
+.list-container tr:nth-child(even) td {
+  background-color: #e4e8fa;
+}
+
+
+/* =========================================================
+   TABLE ACTION BUTTONS
+   ========================================================= */
+
+.list-container td button {
+  margin: 4px;
+  padding: 6px 12px;
+
+  border: none;
+  border-radius: 6px;
+
+  background-color: #e84393;
+  color: #ffffff;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.list-container td button:hover {
+  background-color: #d63384;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1200px) {
+  .App {
+    width: 95%;
+  }
+}
+
+@media (max-width: 992px) {
+  .inner {
+    flex-wrap: wrap;
+  }
+
+  .inner input,
+  .inner select,
+  .inner button {
+    flex: 1 1 48%;
+  }
+
+  .filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .inner {
+    flex-direction: column;
+  }
+
+  .inner input,
+  .inner select,
+  .inner button,
+  .filter button,
+  .filter select {
+    width: 100%;
+  }
+
+  .table-wraped {
+    overflow-x: auto;
+  }
+
+  table {
+    min-width: 600px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main h1 {
+    font-size: 22px;
+  }
+
+  .list-container td button {
+    width: 100%;
+  }
+}
